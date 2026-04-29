@@ -1,0 +1,4 @@
+source_label,count,mean,median,std,min,max
+AI-edited,70,511.64,519.0,137.7,162,946
+AI-generated,70,469.39,468.0,13.56,448,496
+Human-style,70,501.43,504.0,135.55,158,908
